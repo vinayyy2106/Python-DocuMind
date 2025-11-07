@@ -1,0 +1,26 @@
+# ---- Core Framework ----
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+
+# ---- LangChain Ecosystem ----
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-qdrant
+langchain-text-splitters
+langgraph
+
+# ---- Vector Store ----
+qdrant-client
+
+# ---- AI and NLP ----
+openai
+pypdf
+tiktoken
+
+# ---- Utilities ----
+tqdm
+requests
